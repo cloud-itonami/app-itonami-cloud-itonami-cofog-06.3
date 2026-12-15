@@ -1,0 +1,90 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-cofog-06-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiCofog063",
+  "ontologySha256": "57e5a1d00a50834f9a132adcb15ead6ea39eec69801f5ae30445705c10038f97",
+  "ontologyMetadataSha256": "ec84b1f2513dc5b802b382de4b12e1f941b174f545087957a90f38558c90bba5",
+  "sdkTreeSha256": "3d781a49a90c381a6e7b5ef9c863a011e3107755c7caf3b9cc15c8ff37567fdf",
+  "fileCount": 20,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "e2e8b094d2277e95a2f5e3dd937cd40bbea1dca7b2da821d7ee7118431e343c5"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "1eeafc1da5e9b3030f0c0423e40c60be4d17d424871029dd1ae0094c9cc751dc"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "0ee3cd8c4edf152a6c34aba33e847ae0548918d5bb3797b1264b63a026311573"
+    },
+    {
+      "path": "sdk/ontology/actions/appendAuditEntry.ts",
+      "sha256": "4e189f1ea6f3021e6e80aeca6d1ce51633e89a5cab148453b765602c6ff4c061"
+    },
+    {
+      "path": "sdk/ontology/actions/approveGovernorVerdict.ts",
+      "sha256": "c994131889d148aaed53faf6feb60fc9a242d19b2fb2186f9e42b55ac050fbe2"
+    },
+    {
+      "path": "sdk/ontology/actions/escalateCriticalLeak.ts",
+      "sha256": "02441b53619b56f5bcf2e230155d2d37f4042b078ef5a243a3d1cc20852a4dc9"
+    },
+    {
+      "path": "sdk/ontology/actions/initiateLeakSurvey.ts",
+      "sha256": "feecd42c94432b38e79757a1568ca24844d49379cf15190770450185edf5df9f"
+    },
+    {
+      "path": "sdk/ontology/actions/logPipeCondition.ts",
+      "sha256": "a00217713cd4a0cddd17593f9eddccff66b9362db5a3587512cf834a81e0f7c7"
+    },
+    {
+      "path": "sdk/ontology/actions/scheduleRepairRecommendation.ts",
+      "sha256": "bdab9b7c0155754d132c7c13816c9692228fca58348253615e373211a30e28a7"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "971ff93adf18d2464c8da57e7955a89d182e67cb277f1e8a094706a2dbd9a8c3"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "8bf2127eaac0cba6882364e9ae3d59aa39e7f690b63bfd3874f9d814b9945320"
+    },
+    {
+      "path": "sdk/ontology/objects/AcousticTelemetryReading.ts",
+      "sha256": "db8616422c272b0960a5ebb3ddea5b5c43a6a04a48f6578b43b818f9b234edf1"
+    },
+    {
+      "path": "sdk/ontology/objects/AuditLedgerEntry.ts",
+      "sha256": "2ec7dc5de16c2d56f1b11b1e67cc4de3fc6c8299f86d7cf7e4970bc0771fe5da"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernorVerdict.ts",
+      "sha256": "9ee9608ec0c035a6cbeca4751959283b164c565390e4d11082c04a19ce51db02"
+    },
+    {
+      "path": "sdk/ontology/objects/LeakSurveyRecord.ts",
+      "sha256": "c68f045a4e1249c602f50108c8b7e16de8b31af78c742a5db91bb5a89eb5129c"
+    },
+    {
+      "path": "sdk/ontology/objects/PipeNetworkSegment.ts",
+      "sha256": "4f1bbecff8d1462ce272de112820989057f83ce9171f87dadf78998ad2b0f374"
+    },
+    {
+      "path": "sdk/ontology/objects/RepairRecommendation.ts",
+      "sha256": "5eceddc4f9a55dd01f4d89678138fa0be0ee9f92871b41303bf9f4af44d92573"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
