@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { LeakSurveyRecord } from './LeakSurveyRecord.js';
+import type { Cofog063SchemeEntry } from './Cofog063SchemeEntry.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,32 +15,34 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace PipeNetworkSegment {
+export namespace Cofog063Receipt {
   export type PropertyKeys =
-    | 'assetTag'
+    | 'canonicalTargetId'
     | 'createdAt'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'installYear'
-    | 'lastSurveyDate'
-    | 'materialType'
-    | 'pipeDiameterMm'
+    | 'ontologyVerificationState'
+    | 'receiptId'
+    | 'repositoryAnchorId'
+    | 'rootCid'
+    | 'schemeEntryId'
+    | 'storageBackend'
     | 'updatedAt'
-    | 'validationDigest';
+    | 'validationDigest'
+    | 'verifiedAt';
 
   export interface Links {
-    readonly surveyRecords: LeakSurveyRecord.ObjectSet;
+    readonly schemeEntry: $SingleLinkAccessor<Cofog063SchemeEntry>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'AssetTag'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly assetTag: $PropType['string'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -56,12 +58,6 @@ export namespace PipeNetworkSegment {
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
-     */
-    readonly entityId: $PropType['string'];
-    /**
-     *   property status: active
-     *
      *   display name: 'ExecutionMode'
      */
     readonly executionMode: $PropType['string'] | undefined;
@@ -74,27 +70,39 @@ export namespace PipeNetworkSegment {
     /**
      *   property status: active
      *
-     *   display name: 'InstallYear'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly installYear: $PropType['integer'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'LastSurveyDate'
+     *   display name: 'ReceiptId'
      */
-    readonly lastSurveyDate: $PropType['timestamp'] | undefined;
+    readonly receiptId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'MaterialType'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly materialType: $PropType['string'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'PipeDiameterMm'
+     *   display name: 'RootCid'
      */
-    readonly pipeDiameterMm: $PropType['integer'] | undefined;
+    readonly rootCid: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'SchemeEntryId'
+     */
+    readonly schemeEntryId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'StorageBackend'
+     */
+    readonly storageBackend: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -107,38 +115,44 @@ export namespace PipeNetworkSegment {
      *   display name: 'ValidationDigest'
      */
     readonly validationDigest: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'VerifiedAt'
+     */
+    readonly verifiedAt: $PropType['timestamp'] | undefined;
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<PipeNetworkSegment, PipeNetworkSegment.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Cofog063Receipt, Cofog063Receipt.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof PipeNetworkSegment.Props = keyof PipeNetworkSegment.Props,
-  > = $Osdk.Instance<PipeNetworkSegment, OPTIONS, K>;
+    K extends keyof Cofog063Receipt.Props = keyof Cofog063Receipt.Props,
+  > = $Osdk.Instance<Cofog063Receipt, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof PipeNetworkSegment.Props = keyof PipeNetworkSegment.Props,
+    K extends keyof Cofog063Receipt.Props = keyof Cofog063Receipt.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface PipeNetworkSegment extends $ObjectTypeDefinition {
+export interface Cofog063Receipt extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'PipeNetworkSegment';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Cofog063Receipt';
+  primaryKeyApiName: 'receiptId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: PipeNetworkSegment.ObjectSet;
-    props: PipeNetworkSegment.Props;
-    linksType: PipeNetworkSegment.Links;
-    strictProps: PipeNetworkSegment.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'PipeNetworkSegment';
-    description: 'A discrete segment of municipal water distribution infrastructure under survey scope, identified by asset tag and geographic coordinates.';
-    displayName: 'Pipe Network Segment';
+    objectSet: Cofog063Receipt.ObjectSet;
+    props: Cofog063Receipt.Props;
+    linksType: Cofog063Receipt.Links;
+    strictProps: Cofog063Receipt.StrictProps;
+    requiredProps: 'receiptId';
+    apiName: 'Cofog063Receipt';
+    description: 'Content-addressed CARv2 / B2 persistence receipt for COFOG-06.3.';
+    displayName: 'COFOG-06.3 Yataverse Receipt';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -146,24 +160,24 @@ export interface PipeNetworkSegment extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      surveyRecords: $ObjectMetadata.Link<LeakSurveyRecord, true>;
+      schemeEntry: $ObjectMetadata.Link<Cofog063SchemeEntry, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'receiptId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'AssetTag'
+       *   display name: 'CanonicalTargetId'
        */
-      assetTag: $PropertyDef<'string', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -179,12 +193,6 @@ export interface PipeNetworkSegment extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
-       */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
-      /**
-       *   property status: active
-       *
        *   display name: 'ExecutionMode'
        */
       executionMode: $PropertyDef<'string', 'nullable', 'single'>;
@@ -197,27 +205,39 @@ export interface PipeNetworkSegment extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'InstallYear'
+       *   display name: 'OntologyVerificationState'
        */
-      installYear: $PropertyDef<'integer', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'LastSurveyDate'
+       *   display name: 'ReceiptId'
        */
-      lastSurveyDate: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      receiptId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'MaterialType'
+       *   display name: 'RepositoryAnchorId'
        */
-      materialType: $PropertyDef<'string', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'PipeDiameterMm'
+       *   display name: 'RootCid'
        */
-      pipeDiameterMm: $PropertyDef<'integer', 'nullable', 'single'>;
+      rootCid: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'SchemeEntryId'
+       */
+      schemeEntryId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'StorageBackend'
+       */
+      storageBackend: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -230,22 +250,28 @@ export interface PipeNetworkSegment extends $ObjectTypeDefinition {
        *   display name: 'ValidationDigest'
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'VerifiedAt'
+       */
+      verifiedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
     };
-    rid: 'ri.PipeNetworkSegment';
+    rid: 'ri.Cofog063Receipt';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'receiptId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const PipeNetworkSegment = {
+export const Cofog063Receipt = {
   type: 'object',
-  apiName: 'PipeNetworkSegment',
+  apiName: 'Cofog063Receipt',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'receiptId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.PipeNetworkSegment',
+    rid: 'ri.Cofog063Receipt',
   },
-} satisfies PipeNetworkSegment & { internalDoNotUseMetadata: { rid: string } } as PipeNetworkSegment;
+} satisfies Cofog063Receipt & { internalDoNotUseMetadata: { rid: string } } as Cofog063Receipt;

@@ -1,6 +1,6 @@
-export { AcousticTelemetryReading } from './objects/AcousticTelemetryReading.js';
-export { AuditLedgerEntry } from './objects/AuditLedgerEntry.js';
-export { GovernorVerdict } from './objects/GovernorVerdict.js';
-export { LeakSurveyRecord } from './objects/LeakSurveyRecord.js';
-export { PipeNetworkSegment } from './objects/PipeNetworkSegment.js';
-export { RepairRecommendation } from './objects/RepairRecommendation.js';
+export { Cofog063ConceptNode } from './objects/Cofog063ConceptNode.js';
+export { Cofog063CrosswalkEdge } from './objects/Cofog063CrosswalkEdge.js';
+export { Cofog063Receipt } from './objects/Cofog063Receipt.js';
+export { Cofog063SchemeEntry } from './objects/Cofog063SchemeEntry.js';
+export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
+export { BunruiTaikeiScheme } from './objects/BunruiTaikeiScheme.js';
